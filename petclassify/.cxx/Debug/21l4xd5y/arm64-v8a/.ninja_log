@@ -1,0 +1,10 @@
+# ninja log v5
+50	756	8035583014230457	CMakeFiles/pet-classify-MS.dir/src/main/cpp/MSNetWork.cpp.o	15a4c40db89dd68b
+1	1013	8035583016339105	CMakeFiles/pet-classify-MS.dir/src/main/cpp/PetMindSporeNetnative.cpp.o	530d87e02220bb05
+1014	1172	8035583018654607	../../../../libs/arm64-v8a/libpet-classify-MS.so	352bb1cfb141dde7
+0	15	0	clean	2f76eff7297542ed
+47	936	8035588911936796	CMakeFiles/pet-classify-MS.dir/src/main/cpp/MSNetWork.cpp.o	15a4c40db89dd68b
+3	1196	8035588914487926	CMakeFiles/pet-classify-MS.dir/src/main/cpp/PetMindSporeNetnative.cpp.o	530d87e02220bb05
+1196	1387	8035588916576288	../../../../libs/arm64-v8a/libpet-classify-MS.so	352bb1cfb141dde7
+3	1332	8035593839489911	CMakeFiles/pet-classify-MS.dir/src/main/cpp/PetMindSporeNetnative.cpp.o	530d87e02220bb05
+1334	1677	8035593844524561	../../../../libs/arm64-v8a/libpet-classify-MS.so	352bb1cfb141dde7

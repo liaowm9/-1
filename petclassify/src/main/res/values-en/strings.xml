@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pet_classify_title">Pet Classification</string>
+    <string name="title_pet_classify">Pet Classification</string>
+    <string name="select_photo">Select Photo</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="btn_classify">Classify</string>
+    <string name="select_image_placeholder">Select a cat or dog image</string>
+    <string name="result_title">Classification Result</string>
+    <string name="result_label">Result:</string>
+    <string name="result_confidence">Confidence:</string>
+    <string name="result_time">Inference Time:</string>
+    <string name="classifying">Classifying...</string>
+    <string name="classification_failed">Classification failed, please try again</string>
+    <string name="select_image_first">Please select an image first</string>
+    <string name="model_not_loaded">Model not loaded, please restart</string>
+    <string name="model_load_failed">Model load failed</string>
+    <string name="explain_title">Help</string>
+    <string name="explain_pet_classify">This module uses MindSpore Lite to classify pet images. Select or take a photo of a cat or dog, and the model will identify the pet type and display the confidence score.
+
+Model: pet.ms (MobileNetV2-based binary classifier)
+Input: 224x224 RGB image
+Output: Cat / Dog classification with confidence</string>
+    <string name="help">Help</string>
+    <string name="more">More</string>
+    <string name="pet_classify_desc">Powered by MindSpore Lite. This model uses MobileNetV2 architecture trained on cat/dog dataset, compressed and quantized for mobile deployment. Select a pet photo to see AI classification in action.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pet_classify_title">猫狗分类</string>
+    <string name="title_pet_classify">猫狗分类</string>
+    <string name="select_photo">选择图片</string>
+    <string name="take_photo">拍照</string>
+    <string name="btn_classify">开始分类</string>
+    <string name="select_image_placeholder">选择一张猫或狗的图片</string>
+    <string name="result_title">分类结果</string>
+    <string name="result_label">识别结果：</string>
+    <string name="result_confidence">置信度：</string>
+    <string name="result_time">推理耗时：</string>
+    <string name="classifying">正在识别中...</string>
+    <string name="classification_failed">分类失败，请重试</string>
+    <string name="select_image_first">请先选择一张图片</string>
+    <string name="model_not_loaded">模型未加载，请重启</string>
+    <string name="model_load_failed">模型加载失败</string>
+    <string name="explain_title">帮助</string>
+    <string name="explain_pet_classify">本模块使用MindSpore Lite进行宠物图像分类。选择或拍摄一张猫或狗的照片，模型将识别宠物类型并显示置信度。
+
+模型：pet.ms（基于MobileNetV2的二分类模型）
+输入：224x224 RGB图像
+输出：猫/狗分类结果及置信度</string>
+    <string name="help">帮助</string>
+    <string name="more">更多</string>
+    <string name="pet_classify_desc">基于MindSpore Lite框架，采用MobileNetV2架构在猫狗数据集上训练，经过模型压缩和量化后部署到移动端。选择一张宠物照片，体验AI分类的效果。</string>
+</resources>

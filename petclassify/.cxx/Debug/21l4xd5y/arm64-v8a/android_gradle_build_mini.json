@@ -1,0 +1,30 @@
+{
+  "buildFiles": [
+    "C:\\projects\\Mindspore_inhand-main\\petclassify\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\AndroidSdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\projects\\Mindspore_inhand-main\\petclassify\\.cxx\\Debug\\21l4xd5y\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\AndroidSdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\projects\\Mindspore_inhand-main\\petclassify\\.cxx\\Debug\\21l4xd5y\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "pet-classify-MS::@6890427a1f51a3e7e1df": {
+      "artifactName": "pet-classify-MS",
+      "abi": "arm64-v8a",
+      "output": "C:\\projects\\Mindspore_inhand-main\\petclassify\\libs\\arm64-v8a\\libpet-classify-MS.so",
+      "runtimeFiles": [
+        "C:\\projects\\Mindspore_inhand-main\\petclassify\\src\\main\\cpp\\mindspore-lite-1.1.0-inference-android\\lib\\aarch64\\libmindspore-lite.so",
+        "C:\\AndroidSdk\\ndk\\21.3.6528147\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\aarch64-linux-android\\21\\liblog.so"
+      ]
+    }
+  }
+}
